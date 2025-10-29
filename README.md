@@ -1,2 +1,0 @@
-# profit-calculator
-الأرباح التراكمية 
